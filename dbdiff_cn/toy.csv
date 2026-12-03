@@ -766,9 +766,9 @@ SourceText_lang,ID,ItemID,Flags,SourceTypeEnum
 |cFFFFD200发现：|r沉思者的传送门,1175,190196,0,-1
 |cFFFFD200商人出售：|r瓦伊罗|n|cFFFFD200地区：|r扎雷殁提斯|n|cFFFFD200阵营：|r开悟者 - 崇拜|n|cFFFFD200价格：|r5000|TINTERFACE\MONEYFRAME\UI-GOLDICON.BLP:0|t,1176,190237,4,2
 |cFFFFD200掉落：|r贪婪者赛·拉兹|n|cFFFFD200地区：|r扎雷殁提斯,1177,190238,0,0
-,1178,190333,0,-1
+|cFFFFD200商人出售：|r奥利·玛努|n|cFFFFD200地区：|r扎雷殁提斯|n|cFFFFD200价格：|r100|Hcurrency:1979|h|TInterface\ICONS\INV_Trinket_ProgenitorRaid_02_Blue.BLP:0|t|h,1178,190333,0,2
 |cFFFFD200宝藏：|r句法宝箱|n|cFFFFD200地区：|r扎雷殁提斯|n,1179,190457,0,0
-,1180,190734,0,-1
+|cFFFFD200宝藏：|r沙蚀宝箱|n|cFFFFD200地区：|r扎雷殁提斯,1180,190734,0,0
 ,1181,190754,0,-1
 |cFFFFD200地区：|r化生园林,1182,190853,0,0
 |cFFFFD200地区：|r化生之庭,1183,190926,0,0
@@ -1186,7 +1186,11 @@ SourceText_lang,ID,ItemID,Flags,SourceTypeEnum
 |cFFFFD200宝藏：|r|cffA335EE古代储物箱|n|cFFFFD200地区：|r金多赞的迷宫,1766,280823,4,-1
 |cFFFFD200掉落：|r基希克斯|n|cFFFFD200地区：|r基希克斯破封,1767,281615,0,0
 |cFFFFD200宝藏：|r|cffA335EE古代储物箱|n|cFFFFD200地区：|r金多赞的迷宫,1768,280825,4,-1
+|cFFFFD200特殊|r,1772,284220,2,9
 |cFFFFD200游戏商城|r|n,1773,284572,2,9
 |cFFFFD200掉落：|r基希克斯（史诗）|n|cFFFFD200地区：|r基希克斯破封,1775,284159,0,-1
 |cFFFFD200任务：|r不惜一切代价|n|cFFFFD200地区：|r祖阿曼|n|cFFFFD200地区：|r永歌森林|n|cFFFFD200地区：|r盘卷蛇岛|n|cFFFFD200地区：|r阿塔乌特克地窟,1780,281136,0,1
 |cFFFFD200任务：|r……有时正是归途|n|cFFFFD200地区：|r永歌森林|n|cFFFFD200地区：|r金多赞的迷宫,1781,286643,0,2
+|cFFFFD200世界事件：|r冬幕节|n|n,1782,286660,2,6
+|cFFFFD200游戏模式：|r奇闻之境,1790,288899,2,-1
+|cFFFFD200游戏模式：|r奇闻之境,1793,288912,2,-1

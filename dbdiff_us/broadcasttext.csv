@@ -8,7 +8,7 @@ BY FIRE BE PURGED!,,9426,0,0,0,71,0,0,8046,0,0,0,0,0,0,0
 Loss of life unavoidable.,,33996,0,0,0,65,0,0,0,0,0,0,0,0,0,0
 I do what I must.,,33997,0,0,0,65,0,0,0,0,0,0,0,0,0,0
 You are out of time.,,34001,0,0,0,65,0,0,0,0,0,0,0,0,0,0
-Perhaps it is your imperfections... that which grants you free will... that allows you to persevere against all cosmically calculated odds. You prevail where the Titan's own perfect creations have failed.,,34012,0,0,0,65,0,0,0,0,0,0,0,0,0,0
+Perhaps it is your imperfections... that which grants you free will... that allows you to persevere against all cosmically calculated odds. You prevail where the titans' own perfect creations have failed.,,34012,0,0,0,65,0,4,0,0,0,0,0,0,0,0
 ,Captain! Shipwreck off the starboard bow! There appear to be survivors!,39672,0,0,0,71,0,0,0,20916,0,0,0,0,0,0
 Now get your minds right! We'll be killing orcs within the hour.,,41964,0,0,1,71,0,0,21208,0,0,0,0,0,0,0
 Fall in!,,41984,0,0,22,71,0,0,21205,0,0,0,0,0,0,0
@@ -3947,15 +3947,15 @@ Turn the cannon on Kil'jaeden's ship!,,135290,0,0,0,68,0,0,87250,0,0,0,0,0,0,0
 But your ally saved many of us from the Legion's grasp. Perhaps you have changed.,,135982,0,0,396,68,0,0,88232,0,0,0,0,0,0,0
 We seek you as allies. We came to Argus at the call of the Army of the Light to bring an end to the Legion. Stand with us once more!,,135988,0,0,1,68,0,0,88285,0,0,0,0,0,0,0
 An end? Pah! Their numbers are beyond measure. It is an impossible task. A death wish!,,135989,0,0,396,68,0,0,88273,0,0,0,0,0,0,0
-"What is your bidding, master?",,136040,0,0,0,70,0,0,88390,0,0,0,0,0,0,0
-The circle nears completion. The mortals must not disrupt the rebirth.,,136041,0,0,0,70,0,0,88391,0,0,0,0,0,0,0
-Those who will not serve shall be destroyed. It is the only way.,,136042,0,0,0,78,0,0,88392,0,0,0,0,0,0,0
-"Become the instrument of my wrath once again, Aggramar. End this incursion of the Light.",,136043,0,0,0,70,0,0,88393,0,0,0,0,0,0,0
-The hour of rebirth draws near. Are the souls prepared?,,136044,0,0,0,70,0,0,88395,0,0,0,0,0,0,0
-"Our kin still resist the true path, master. But they will soon be broken.",,136045,0,0,0,70,0,0,88396,0,0,0,0,0,0,0
-One still eludes us. Her essence is needed to ensure the victory of my crusade.,,136046,0,0,0,70,0,0,88397,0,0,0,0,0,0,0
-"The Life-Binder will soon reveal herself. She will not escape me, master!",,136047,0,0,0,70,0,0,88398,0,0,0,0,0,0,0
-"When my new Pantheon rises, no power in the universe will stand against the Legion!",,136048,0,0,0,70,0,0,88399,0,0,0,0,0,0,0
+"What is your bidding, master?",,136040,0,0,0,70,0,6,88390,0,0,0,0,0,0,0
+The circle nears completion. The mortals must not disrupt the rebirth.,,136041,0,0,0,70,0,6,88391,0,0,0,0,0,0,0
+Those who will not serve shall be destroyed. It is the only way.,,136042,0,0,0,70,0,6,88392,0,0,0,0,0,0,0
+"Become the instrument of my wrath once again, Aggramar. End this incursion of the Light.",,136043,0,0,0,70,0,6,88393,0,0,0,0,0,0,0
+The hour of rebirth draws near. Are the souls prepared?,,136044,0,0,0,70,0,6,88395,0,0,0,0,0,0,0
+"Our kin still resist the true path, master. But they will soon be broken.",,136045,0,0,0,70,0,6,88396,0,0,0,0,0,0,0
+One still eludes us. Her essence is needed to ensure the victory of my crusade.,,136046,0,0,0,70,0,6,88397,0,0,0,0,0,0,0
+"The Life-Binder will soon reveal herself. She will not escape me, master!",,136047,0,0,0,70,0,6,88398,0,0,0,0,0,0,0
+"When my new Pantheon rises, no power in the universe will stand against the Legion!",,136048,0,0,0,70,0,6,88399,0,0,0,0,0,0,0
 ,I remember the awakening... how life sprang forth all around us.,136049,0,0,0,70,0,0,0,88400,0,0,0,0,0,0
 ,I remember unity... until it was shattered by betrayal.,136050,0,0,0,70,0,0,0,88401,0,0,0,0,0,0
 ,I remember fleeing... to keep him from his prize.,136051,0,0,0,70,0,0,0,88402,0,0,0,0,0,0
@@ -8625,7 +8625,7 @@ Do you think that's what Gran'da Magni was hearing all those years when he was t
 "On Azeroth, the Pantheon sensed a powerful source of corruption. To protect the Worldsoul, they sent us, the keepers, to lead the titanforged forces into battle.",,265455,0,0,0,100,0,4,252047,0,0,0,0,0,0,0
 "In time, we rooted out and defeated the threat, imprisoning its last vestiges in the deep places of the world.",,265456,0,0,0,100,0,4,252048,0,0,0,0,0,0,0
 "Then, led by Aman'Thul himself, the titans set toward studying the soul of Azeroth to determine whether it truly was the one they sought.",,265457,0,0,0,100,0,4,252049,0,0,0,0,0,0,0
-"To aid the titans, we keepers were tasked with engineering the Manifold--a vast, world-spanning complex of machines, forges and installations.",,265459,0,0,0,100,0,4,252050,0,0,0,0,0,0,0
+"To aid the titans, we keepers were tasked with engineering the Manifold--a vast, world-spanning complex of machines, forges, and installations.",,265459,0,0,0,100,0,4,252050,0,0,0,0,0,0,0
 "Working in tandem, they would bring order to Azeroth, and create a means by which the Pantheon could examine the Worldsoul in depth.",,265460,0,0,0,100,0,4,252051,0,0,0,0,0,0,0
 That corruption the keeper's talking about... that's the Old Gods. That must be why they were here as well--for the power of the Worldsoul...,,265461,0,0,0,100,0,4,252052,0,0,0,0,0,0,0
 "Though I've also read that while the titans defeated the Old Gods, they tore a wound in the world. Always thought that was just a metaphor.",,265462,0,0,0,100,0,4,252053,0,0,0,0,0,0,0
@@ -9838,6 +9838,16 @@ I'll drink to that. To Lorna and Ariok. To a better world.,,296031,0,0,0,324,0,1
 You are a soldier of the noble Alliance--a coalition of kingdoms upholding the ideals of valor and justice across Azeroth.,,296856,0,0,0,334,0,6,298425,0,0,0,0,0,0,0
 We've fought together for a thousand years. Do you not trust me?,,297412,0,0,1,324,0,7,300810,0,0,0,0,0,0,0
 ,"I do, Lothraxion. When Decimus does betray us, I trust you to put them down.",297413,0,0,1,324,0,7,0,300852,0,0,0,0,0,0
+"""It is a story of desire:",,297531,0,0,0,334,0,4,0,0,0,0,0,0,0,0
+"A solitary traveler happened upon a stranger, sitting by a fire.",,297536,0,0,0,334,0,4,0,0,0,0,0,0,0,0
+"Once upon a time, on a lonely stretch of road.",,297539,0,0,0,334,0,4,0,0,0,0,0,0,0,0
+"And the traveler, road-weary and disquieted by the midnight gloom, agreed.",,297540,0,0,0,334,0,4,0,0,0,0,0,0,0,0
+"""Let me tell you a story!"" The stranger implored.",,297541,0,0,0,334,0,4,0,0,0,0,0,0,0,0
+"""It begins, as such tales often do,",,297565,0,0,0,334,0,4,0,0,0,0,0,0,0,0
+"Of blood spilling from kinship,",,297566,0,0,0,334,0,4,0,0,0,0,0,0,0,0
+"""It is a story that yearns to be told,",,297567,0,0,0,334,0,4,0,0,0,0,0,0,0,0
+"""Of worlds woven with delusion and death;",,297568,0,0,0,334,0,4,0,0,0,0,0,0,0,0
+"skulls cracking with madness,",,297588,0,0,0,334,0,4,0,0,0,0,0,0,0,0
 Your father refused the legacy. It's yours if you want it.,,297938,0,0,0,326,0,4,306043,0,0,0,0,0,0,0
 It does feel right.,,297944,0,0,0,326,0,4,306042,0,0,0,0,0,0,0
 "I'll do it. Faol told me that the Silver Hand was meant to protect the defenseless, during war as well as peace.",,297946,0,0,0,326,0,4,306041,0,0,0,0,0,0,0
@@ -10049,19 +10059,19 @@ We cannot abandon them to the Void.,,303209,0,0,0,326,0,4,313178,0,0,0,0,0,0,0
 "Of course, Lor'themar.",,303212,0,0,0,326,0,4,313179,0,0,0,0,0,0,0
 We'll do everything in our power to safeguard them.,,303214,0,0,0,326,0,4,313180,0,0,0,0,0,0,0
 Surely the High Exarch can spare us for a moment to save some lives.,,303216,0,0,0,358,0,4,313181,0,0,0,0,0,0,0
-"Ah, now here is one whose actions ring out over Azeroth. An orc of many names - Warchief, shaman, Thrall. And to his closest companions, Go'el.",,303359,0,0,0,324,0,4,0,0,0,0,0,0,0,0
-"Thrall is the architect of the new Horde. His efforts helped the orcs reclaim their honor and traditions, but he also brought outsiders giving them solidarity against a world that defied their existence.",,303360,0,0,0,324,0,4,0,0,0,0,0,0,0,0
-I could fill hours with the story of his heroics. So I will try to keep this brief.,,303361,0,0,0,324,0,4,0,0,0,0,0,0,0,0
-"Thrall's life starts in tragedy. His parents were betrayed by their own kin when he was just an infant, leaving him orphaned.",,303366,0,0,0,324,0,4,0,0,0,0,0,0,0,0
-It was the humans of Lordaeron that found him - and their hatred of the orcs from the Second War ran deep.,,303367,0,0,0,324,0,4,0,0,0,0,0,0,0,0
-"Once free of the humans' chains, Thrall made contact with his lost kin. Under their tutelage, he came to a decision.",,303372,0,0,0,324,0,4,0,0,0,0,0,0,0,0
-"He would make a home for the orcs on Azeroth, not one born of war and hostility--but one where his kin could truly live to their greatest potential.",,303373,0,0,0,324,0,4,0,0,0,0,0,0,0,0
-"Along his journeys, Thrall met the Frostwolf shaman, Drek'thar, who introduced him to his potential for shamanism.",,303379,0,0,0,324,0,4,0,0,0,0,0,0,0,0
-Honored to be connected with his ancestors in such a way--Thrall did not hesitate to improve his skills and follow the traditions of his blood clan.,,303380,0,0,0,324,0,4,0,0,0,0,0,0,0,0
-It was his calling as a Shaman that was the driving factor for his passing of the mantle of Warchief.,,303381,0,0,0,324,0,4,0,0,0,0,0,0,0,0
-"No longer hiding - Thrall did not wish to retake the mantle of warchief. Instead, he endeavored to protect those who would bring Horde into the future he envisioned.",,303391,0,0,0,324,0,4,0,0,0,0,0,0,0,0
-"The chieftain of the Horde aligned Tauren, Baine Bloodhoof, had been detained. For the crime of wishing for peace.",,303392,0,0,0,324,0,4,0,0,0,0,0,0,0,0
-"With Saurfang and a champion of the Horde's help, Thrall once more fought to break into the gates of Orgrimmar.",,303393,0,0,0,324,0,4,0,0,0,0,0,0,0,0
+,"Thrall--his story touches all of Azeroth. He's an orc of many names--warchief, shaman, Thrall. And to his closest companions, Go'el.",303359,0,0,0,324,0,4,0,361282,0,0,0,0,0,0
+,He was the architect of the new Horde. Thrall's efforts helped the orcs reclaim their honor and traditions. But he also brought in other races--outsiders who wanted solidarity against a world that defied their existence.,303360,0,0,0,324,0,4,0,361283,0,0,0,0,0,0
+,He's done so much in his life that I could spend hours and hours speaking about his storied past--but I'll try to keep this brief.,303361,0,0,0,324,0,4,0,361284,0,0,0,0,0,0
+,"Thrall's life started with tragedy. His parents were betrayed by their own kin when he was just a baby, leaving him orphaned.",303366,0,0,0,324,0,4,0,361285,0,0,0,0,0,0
+,The humans of Lordaeron found him--but their hatred of the orcs from the Second War ran deep.,303367,0,0,0,324,0,4,0,361286,0,0,0,0,0,0
+,"Free from the humans at last, Thrall made contact with his lost kin. He watched them, he learned from them, and eventually he came to a decision.",303372,0,0,0,324,0,4,0,361288,0,0,0,0,0,0
+,He would make a home for the orcs on Azeroth. Not one born of war and hostility--but one where his kin could truly live to their greatest potential.,303373,0,0,0,324,0,4,0,361289,0,0,0,0,0,0
+,"Early in his journeys, Thrall met the Frostwolf shaman, Drek'Thar. Drek'Thar showed Thrall his potential for shamanism.",303379,0,0,0,324,0,4,0,361301,0,0,0,0,0,0
+,"That connection to his ancestors was something that Thrall was missing. He was honored to follow the traditions of his blood clan, continuing to improve his skills over time.",303380,0,0,0,324,0,4,0,361302,0,0,0,0,0,0
+,The calling to be a better shaman was the driving factor for his passing on the mantle of warchief.,303381,0,0,0,324,0,4,0,361303,0,0,0,0,0,0
+,No longer hiding--but Thrall didn't want to retake the mantle of warchief. He just wanted to protect those who would bring the Horde into the future he'd originally envisioned.,303391,0,0,0,324,0,4,0,361311,0,0,0,0,0,0
+,"Baine Bloodhoof, chieftain of the Horde tauren, had been detained for the crime of wishing for peace.",303392,0,0,0,324,0,4,0,361312,0,0,0,0,0,0
+,"Joined by Saurfang and a helpful champion, Thrall once again fought to break into Orgrimmar and free his friend.",303393,0,0,0,324,0,4,0,361313,0,0,0,0,0,0
 The skies are clear!,,303657,0,0,0,326,0,4,315103,0,0,0,0,0,0,0
 Mount up!,,303658,0,0,0,326,0,4,315104,0,0,0,0,0,0,0
 "My own people, captured by the ethereals and their life force siphoned to power these turrets.",,303659,0,0,0,358,0,4,315110,0,0,0,0,0,0,0
@@ -10421,9 +10431,9 @@ Our calling is to protect the roots.,,306329,0,0,0,374,0,4,320163,0,0,0,0,0,0,0
 ,"This failed attempt was believed to have caused the blood plague that tore through the ancient empire, slaying thousands of trolls.",306361,0,0,1,324,0,8,0,336989,1,0,0,0,0,0
 ,He brought glory back to the Gurubashi Empire. But his price was blood. His faithful turned on their own tribes to pay it.,306365,0,0,1,324,0,8,0,337012,0,0,0,0,0,0
 ,"Hakkar was eventually defeated, but his cult remained.",306367,0,0,1,324,0,8,0,337015,0,0,0,0,0,0
-"He was raised as a gladiator, shackled to a life of fighting for the amusement of his master.",,306370,0,0,0,324,0,4,0,0,0,0,0,0,0,0
-"Thrall wished to end the cycle of hatred. And with the assistance of not only the orcs, but the Darkspear Trolls and the Bloodhoof tribe, he reformed the Horde into what we know today.",,306371,0,0,0,324,0,4,0,0,0,0,0,0,0,0
-But Thrall did not wish to lead the Horde forever--eventually he handed off the title to pursue a new horizon.,,306372,0,0,0,324,0,4,0,0,0,0,0,0,0,0
+,"Thrall was raised as a gladiator, shackled to a life of fighting for the amusement of his master.",306370,0,0,0,324,0,4,0,361287,0,0,0,0,0,0
+,"Thrall wanted to end the cycle of hatred. And with the support of not only the orcs, but the Darkspear trolls and the Bloodhoof tribe, he built the Horde into what we know today.",306371,0,0,0,324,0,4,0,361290,0,0,0,0,0,0
+,But Thrall didn't want to lead the Horde forever. Eventually he handed off the title to follow his own path.,306372,0,0,0,324,0,4,0,361291,0,0,0,0,0,0
 ,"The blood came from the dragons that were trying to contain the evil in the temple. Lord Itharius stood outside, helpless to stop the sacrifices.",306535,0,0,0,324,0,8,0,337020,0,0,0,0,0,0
 This knowledge would lead most haranir to abandon Harandar and tear the world apart to find the goddess. That is why the elders chose to keep it secret.,,306645,0,0,1,324,0,4,321704,0,0,0,0,0,0,0
 "But you, Orweyna, and you, $n, have found others who can match this immense power. Perhaps the time for caution has passed.",,306648,0,0,1,324,0,4,321706,0,0,0,0,0,0,0
@@ -10591,8 +10601,50 @@ Oh? How dramatic! I do love it when mortals commit mutiny and insubordination.,,
 "...and no doubt continue their operations, and clean up the mess Leth'ir has left them.",,310389,0,0,0,452,0,10,337619,0,0,0,0,0,0,0
 ,Yes. It would seem our dealings with the Hal'hadar are not over yet.,310390,0,0,0,324,0,10,0,337620,0,0,0,0,0,0
 ,Lorewalker Cho! Isn't this one of your favorite stories? You can handle this one!,310449,0,0,1,324,0,1,0,337543,0,0,0,0,0,0
+,It is people's nature to wonder where we came from. Who or what made us? Why are we here?,310626,0,0,0,324,0,4,0,361992,0,0,0,0,0,0
+,"For ages, the titans, also called the creators or the makers, were shrouded in mystery. Yet they seemed to hold the answers to these questions.",310627,0,0,0,324,0,4,0,361993,0,0,0,0,0,0
+,"Clues lay in the ruins of titan facilities filled with strange, advanced technology. As we've explored, more and more debate has sparked among Azeroth's greatest scholars.",310628,0,0,0,324,0,4,0,361994,0,0,0,0,0,0
+,What are the titans? Are their intentions selfish or benign? And do we owe them our very existence?,310629,0,0,0,324,0,4,0,361995,0,0,0,0,0,0
+,"Let's begin many years ago with a journey into Uldaman, one of the many titan facilities found across Azeroth.",310630,0,0,0,324,0,4,0,361996,0,0,0,0,0,0
+,"Tyr. A name so legendary, it's remembered on our maps. After his heroic sacrifice, his final resting place was called Tirisfal Glades. Tyr's Fall.",310699,0,0,1,324,0,4,0,362454,0,0,0,0,0,0
+,"Many ages later, when the Aspects returned to the long-lost Dragon Isles, they would often recount fond tales of their time with Tyr.",310700,0,0,5,324,0,4,0,362458,0,0,0,0,0,0
+,"Long ago, Tyr convinced the titans to empower five proto-dragons to defend Azeroth. We call them the Aspects.",310701,0,0,1,324,0,4,0,362457,0,0,0,0,0,0
+,"In remembering him, they would learn just how much his legacy still lives on.",310702,0,0,0,324,0,4,0,362459,0,0,0,0,0,0
+,"Born as the daughter of the Lord Admiral of Kul Tiras, Jaina Proudmoore showed an aptitude for magic that sent her far from her seaside home to Dalaran.",310841,0,0,0,324,0,4,0,362127,0,0,0,0,0,0
+,"Brilliant and focused, Jaina excelled at her studies--so much so that she eventually became apprentice to Archmage Antonidas, leader of the Kirin Tor.",310842,0,0,0,324,0,4,0,362128,0,0,0,0,0,0
+,"But Jaina never sought power for power's sake. She possessed wisdom, compassion, and a keen eye for things that others simply didn't see.",310843,0,0,0,324,0,4,0,362129,0,0,0,0,0,0
+,She saw the potential for good in every situation--including allying with races only viewed as enemies by others.,310844,0,0,0,324,0,4,0,362130,0,0,0,0,0,0
+,"The events of the Third War affected Jaina deeply. For years, she and the Horde's leader, Thrall, sought peace. The two became close friends.",310845,0,0,0,324,0,4,0,362131,0,0,0,0,0,0
+,"Jaina founded the city of Theramore along Kalimdor's coast, hoping to foster better relations with the Horde. But it seemed the only one who agreed with her ideals was Thrall.",310846,0,0,0,324,0,4,0,362132,0,0,0,0,0,0
+,"King Varian Wrynn had little interest in allying with the new Horde Thrall had created. Even Jaina's father, Lord Admiral Daelin Proudmoore, fiercely objected.",310847,0,0,0,324,0,4,0,362133,0,0,0,0,0,0
+,"With Rhonin gone, Jaina became the new leader of the Kirin Tor. Though the organization remained neutral at first, the tides of war soon raged and engulfed them.",310848,0,0,0,324,0,4,0,362139,0,0,0,0,0,0
+,"Garrosh convinced the once-neutral Sunreavers to help him reclaim a dark artifact intended to be used as a weapon against the Alliance. When Jaina discovered this, the consequences were swift.",310849,0,0,0,324,0,4,0,362140,0,0,0,0,0,0
+,"Jaina would not allow another Theramore. She demanded the exile or imprisonment of all Horde citizens, guilty or not, under the threat of deadly force.",310850,0,0,0,324,0,4,0,362141,0,0,0,0,0,0
+,So began the Purge of Dalaran.,310851,0,0,0,324,0,4,0,362142,0,0,0,0,0,0
+,"Jaina considered Dalaran and the Kirin Tor as fully aligned with the Alliance. But when the Burning Legion returned to assault Azeroth, the Kirin Tor disagreed.",310852,0,0,0,324,0,4,0,362148,0,0,0,0,0,0
+,"The Council of Six outvoted Jaina, agreeing that in order to defend the world against the Legion, the Alliance and Horde had to work together again, just as they had on Hyjal.",310853,0,0,0,324,0,4,0,362149,0,0,0,0,0,0
+,"Upset and feeling betrayed by her own people, Jaina resigned, leaving the Council of Six and the Kirin Tor behind.",310854,0,0,0,324,0,4,0,362150,0,0,0,0,0,0
+,"The Curse of Flesh. The titanforged believed it weakened them, but it also resulted in flourishing communities and unique cultures.",310869,0,0,0,324,0,4,0,362005,0,0,0,0,0,0
+,"Earthen became dwarves. Mecha-gnomes became gnomes. Iron vrykul became vrykul, and eventually, humans!",310870,0,0,0,324,0,4,0,362006,0,0,0,0,0,0
+,But there are many mysterious influences on Azeroth. What is it that draws beings like the Old Gods and the titans here?,310871,0,0,0,324,0,4,0,362007,0,0,0,0,0,0
+,The archives of Archaedas explained that our world itself is an entity that could become something uniquely powerful!,310872,0,0,0,324,0,4,0,362008,0,0,0,0,0,0
+,"Grief, fury--it doesn't even begin to describe what Jaina felt at the loss of her beloved home, her friends, her found family.",310873,0,0,0,324,0,4,0,362151,0,0,0,0,0,0
+,She wanted revenge. She wanted Orgrimmar wiped off the map. And she was powerful enough to make that happen.,310874,0,0,0,324,0,4,0,362152,0,0,0,0,0,0
+,"Thrall tried to talk her down, but he was the one who'd put Garrosh Hellscream in charge. His pleas were answered not by words, but blows.",310875,0,0,0,324,0,4,0,362153,0,0,0,0,0,0
+,"This essence of Azeroth is called her Worldsoul. Let's hear some of Archaedas's message, accessed from within the Tribunal of Ages.",310876,0,0,0,324,0,4,0,362009,0,0,0,0,0,0
+,"But before she could unleash her grief-fueled rage upon Orgrimmar, Kalecgos appeared. He asked Jaina if this was what she wanted her legacy to be--to be another Arthas, murdering a city in cold blood.",310877,0,0,0,324,0,4,0,362154,0,0,0,0,0,0
+,"The words struck true. Jaina stepped down... but peace with the Horde was no longer an option in her heart, and Thrall was no longer a friend.",310878,0,0,0,324,0,4,0,362155,0,0,0,0,0,0
+,"Tyr died because another keeper, Loken, fell to Old God corruption.",310883,0,0,1,324,0,4,0,362477,0,0,0,0,0,0
+,Loken began enforcing the will of the Old Gods. Tyr rose to confront him after the vrykul sought his help.,310884,0,0,1,324,0,4,0,362478,0,0,0,0,0,0
+,"Tyr, possessing a strong sense of justice and compassion, led the scattered vrykul to safety.",310885,0,0,1,324,0,4,0,362479,0,0,0,0,0,0
+,"But when they were discovered by Loken's servant Zakajz, Tyr made the ultimate sacrifice to protect his friends.",310886,0,0,1,324,0,4,0,362480,0,0,0,0,0,0
+,"Over the ages, some vrykul descendants became mortal humans. And many mortals, like the Tyr's Guard, still venerate Tyr for his sacrifice today.",310887,0,0,603,324,0,4,0,362481,0,0,0,0,0,0
 The Amani are to blame for this! Muster our forces. We'll march through Zul'Aman and end Kith'ix once and for all.,,311063,0,0,0,324,0,7,355153,0,0,0,0,0,0,0
 ,"And start yet another war? We must fight beside the Amani, not invade them!",311065,0,0,0,324,0,7,0,355154,0,0,0,0,0,0
+,"We learned much about the titans' influence on Azeroth, but what about the titans themselves?",311435,0,0,6,324,0,4,0,362014,0,0,0,0,0,0
+,"We know their names: Aman'Thul, Eonar, Khaz'goroth, Golganneth, Norgannon, Sargeras, and Aggramar. They are called the Pantheon.",311436,0,0,1,324,0,4,0,362015,0,0,0,0,0,0
+,Their records state they traverse the stars in search of Worldsouls to nurture into new young titans.,311437,0,0,5,324,0,4,0,362016,0,0,0,0,0,0
+,"Worldsouls are often beset by demons, Void, and more. Two of the Pantheon were charged with eradicating these threats by force.",311438,0,0,0,324,0,4,0,362017,0,0,0,0,0,0
 Liadrin is right. We've enough enemies as it is.,,311545,0,0,0,324,0,7,355155,0,0,0,0,0,0,0
 You damn snakes! Let go of me!,,311546,0,0,0,324,0,4,342719,0,0,0,0,0,0,0
 "Umbric, we'd make faster progress if you'd just pull the information from these cultists' minds with the Void.",,311598,0,0,0,324,0,7,343788,0,0,0,0,0,0,0
@@ -10616,6 +10668,15 @@ I'm tempted to attribute it to sheer luck. Yet both you and I know that Arator p
 Let us hope that remains to be true. I've seen what happens when those two forces collide. There is a reason Turalyon and Alleria so often drift apart.,,311616,0,0,0,324,0,7,343857,0,0,0,0,0,0,0
 And Arator is son to both of them. Perhaps in more ways than one.,,311617,0,0,0,324,0,7,343858,0,0,0,0,0,0,0
 "I will keep an eye on him, and guide him when he needs it. Arator has touched the Void... and that seldom happens only once.",,311618,0,0,0,324,0,7,343859,0,0,0,0,0,0,0
+,"Rhonin, what's going on?",311715,0,0,0,358,0,4,0,0,0,0,0,0,0,0
+Look into the sky! The Horde have sent a powerful weapon! We only have one chance!,,311716,0,0,0,358,0,4,0,0,0,0,0,0,0,0
+,No! That must be what is suppressing our ability to teleport away!,311717,0,0,0,358,0,4,0,0,0,0,0,0,0,0
+Help me and I might be able to suppress it!,,311718,0,0,0,358,0,4,0,0,0,0,0,0,0,0
+,Of course!,311719,0,0,0,358,0,4,0,0,0,0,0,0,0,0
+,What are you doing! We have to get everyone else out first!,311720,0,0,0,358,0,4,0,0,0,0,0,0,0,0
+"There's no time! I can draw the explosion, contain it here! Go!",,311721,0,0,0,358,0,4,0,0,0,0,0,0,0,0
+,But you're the leader of the Kirin Tor!,311722,0,0,0,358,0,4,0,0,0,0,0,0,0,0
+And you're our future!,,311723,0,0,0,358,0,4,0,0,0,0,0,0,0,0
 Well... what do you think?,,311845,0,0,0,324,0,4,343567,0,0,0,0,0,0,0
 "All I can say is, you live up to your legacy. This is one to slowly sip on.",,311846,0,0,0,324,0,4,343568,0,0,0,0,0,0,0
 "Ah! Finally, someone who understands! You can't just drink a brew--you savor it.",,311847,0,0,0,324,0,4,343569,0,0,0,0,0,0,0
@@ -10656,6 +10717,7 @@ Don't keep secrets from us!,Don't keep secrets from us!,312635,0,0,0,340,0,4,0,0
 ,"Heh. You be careful, hash'ura. You're starting to sound like an Amani.",312775,0,0,1120,324,0,7,0,343910,0,0,0,0,0,0
 ,"Well... maybe that's not such a bad thing, either.",312776,0,0,1120,324,0,7,0,343911,0,0,0,0,0,0
 ,I just wish I had told him dat he didn't need to.,312777,0,0,1120,324,0,7,0,343905,0,0,0,0,0,0
+,"His life and death were very, very long ago, but we can still hear Tyr's story through those who loved him most: the immortal Dragon Aspects.",313466,0,0,0,324,0,4,0,0,0,0,0,0,0,0
 "Liadrin's faith in the Light was an inspiration to all who spoke, trained, or fought beside her.",,313981,0,0,1,260,0,4,352696,0,0,0,0,0,0,0
 (coughing),,314384,0,0,0,358,0,6,345710,0,0,0,0,0,0,0
 Uncle?!,,314385,0,0,0,358,0,6,345712,0,0,0,0,0,0,0
@@ -10694,6 +10756,11 @@ No!,,314417,0,0,0,358,0,6,345771,0,0,0,0,0,0,0
 NO HASH'EY!,,314419,0,0,0,358,0,6,345773,0,0,0,0,0,0,0
 "NEPHEW, LOOK OUT!",,314420,0,0,0,358,0,6,345776,0,0,0,0,0,0,0
 AUGH!,,314421,0,0,0,358,0,6,345775,0,0,0,0,0,0,0
+Jaina! What's happening in Dalaran?,,314443,0,0,0,324,0,4,362143,0,0,0,0,0,0,0
+,The Kirin Tor was betrayed from within. I've purged the Horde from Dalaran.,314444,0,0,0,324,0,4,0,362144,0,0,0,0,0,0
+But you said--,,314445,0,0,0,324,0,4,362145,0,0,0,0,0,0,0
+,I know what I said. My trust was misplaced.,314446,0,0,0,324,0,4,0,362146,0,0,0,0,0,0
+,They chose their own path.,314447,0,0,0,324,0,4,0,362147,0,0,0,0,0,0
 My thanks for returning her home.,,314818,0,0,1005,324,0,8,352708,0,0,0,0,0,0,0
 ,My thanks for allowing her to travel with us.,314819,0,0,1005,324,0,8,0,352739,0,0,0,0,0,0
 I feel it's important to acknowledge that Liadrin's death--,,314820,0,0,1005,324,0,8,352709,0,0,0,0,0,0,0
@@ -10707,9 +10774,15 @@ Our history cannot be erased overnight. My people built our kingdom on your land
 "She was. And what she fought for--what she died for, I do not want it to die with her.",,314828,0,0,1005,324,0,8,352715,0,0,0,0,0,0,0
 ,We won't be allies.,314829,0,0,1005,324,0,8,0,352743,0,0,0,0,0,0
 No. Not yet.,,314847,0,0,1005,324,0,8,352716,0,0,0,0,0,0,0
+,"With the Horde on the attack, the Alliance needed all the help they could get. Jaina was asked to reconnect with her homeland of Kul Tiras to gain their aid.",314862,0,0,0,324,0,4,0,362163,0,0,0,0,0,0
+,"But her reputation in her homeland was ruined the moment she turned her father over to the Horde so long ago. Kul Tiras viewed her as a traitor, responsible for their leader's death.",314863,0,0,0,324,0,4,0,362164,0,0,0,0,0,0
+,"There was no telling what kind of reception she'd encounter on her arrival. And so Jaina prepared to journey home, the memories of her past actions haunting her every step of the way.",314864,0,0,0,324,0,4,0,362165,0,0,0,0,0,0
 ,"To create the emetic, you need to get the balance of venom in each bottle just right.",314965,0,0,0,324,0,4,0,0,0,0,0,0,0,0
 ,Add enough doses until you reach the balance point of each bottle.,314966,0,0,0,324,0,4,0,0,0,0,0,0,0,0
 ,"Once you start, keep going. If you wait too long, the venom will become diluted.",314967,0,0,0,324,0,4,0,0,0,0,0,0,0,0
+,"Jaina's father Daelin didn't just object to the Horde, he wanted it wiped out. He sailed to Theramore to rescue Jaina from the Horde, refusing to listen when she called them allies.",314984,0,0,0,324,0,4,0,362158,0,0,0,0,0,0
+,"Jaina had to make the most difficult decision of her life. She sided with the Horde over her father, turning away and letting them take her father's life.",314985,0,0,0,324,0,4,0,362159,0,0,0,0,0,0
+,It was a choice that haunted her for years to come. She knew the decision was the correct one... but her heart ached for what she had to do.,314986,0,0,0,324,0,4,0,362160,0,0,0,0,0,0
 ,"When I asked for help, you did not come. Now you wanna war in Zul'Aman?",315373,0,0,0,356,0,4,0,355171,0,0,0,0,0,0
 ,Liadrin has my trust as my hash'ura. But you? No army dat you lead will pass de gates of Zul'Aman.,315383,0,0,0,356,0,4,0,355173,0,0,0,0,0,0
 Then you leave me no choice.,,315385,0,0,0,356,0,4,355175,0,0,0,0,0,0,0
@@ -10881,6 +10954,7 @@ If this was the price of victory... your grandfather would have let her die.,,31
 But I'm sure I can twist you into something... useful.,,317404,0,0,0,374,0,6,353584,0,0,0,0,0,0,0
 (screams in agony),,317406,0,0,0,374,0,6,0,0,0,0,0,0,0,0
 ,(grunts),318265,0,0,0,374,0,6,0,355628,0,0,0,0,0,0
+,"Tyr was a keeper, a servant of the titans, but more importantly, he was a hero and friend to mortals and dragons alike.",318743,0,0,0,324,0,4,0,362455,0,0,0,0,0,0
 ,(gasping),321671,0,0,0,358,0,4,0,361346,0,0,0,0,0,0
 (victorious cheers),,321672,0,0,0,358,0,4,361347,0,0,0,0,0,0,0
 ,(victorious cheers),321673,0,0,0,358,0,4,0,361348,0,0,0,0,0,0
@@ -10893,3 +10967,58 @@ Liadrin?,,321678,0,0,0,358,0,4,361353,0,0,0,0,0,0,0
 Shorel'aran...,,321680,0,0,0,358,0,4,361355,0,0,0,0,0,0,0
 ...my friend.,,321681,0,0,0,358,0,4,361356,0,0,0,0,0,0,0
 (sighs),,325191,0,0,0,358,0,4,369461,0,0,0,0,0,0,0
+"Once upon a time,",,325201,0,0,0,334,0,6,369484,0,0,0,0,0,0,0
+"on a lonely stretch of road,",,325202,0,0,0,334,0,6,369485,0,0,0,0,0,0,0
+"a solitary traveler happened upon a stranger,",,325203,0,0,0,334,0,6,369486,0,0,0,0,0,0,0
+sitting by a fire.,,325204,0,0,0,334,0,6,369487,0,0,0,0,0,0,0
+"""Let me tell you a story!"" the stranger implored.",,325205,0,0,0,334,0,6,369488,0,0,0,0,0,0,0
+"And the traveler,",,325206,0,0,0,334,0,6,369489,0,0,0,0,0,0,0
+"road-weary and disquieted by the midnight gloom, agreed.",,325207,0,0,0,334,0,6,369490,0,0,0,0,0,0,0
+It is a story of desire:,,325208,0,0,0,334,0,6,369491,0,0,0,0,0,0,0
+"Of blood spilling from kinship,",,325209,0,0,0,334,0,6,369492,0,0,0,0,0,0,0
+and love curdling into obsession.,,325210,0,0,0,334,0,6,369493,0,0,0,0,0,0,0
+Of worlds woven with delusion and death:,,325211,0,0,0,334,0,6,369495,0,0,0,0,0,0,0
+"Skulls cracking with madness,",,325212,0,0,0,334,0,6,369496,0,0,0,0,0,0,0
+whispers slipping between the broken bones.,,325213,0,0,0,334,0,6,369497,0,0,0,0,0,0,0
+"It is a story that yearns to be told,",,325214,0,0,0,334,0,6,369498,0,0,0,0,0,0,0
+and mine is the privilege of telling it.,,325215,0,0,0,334,0,6,369499,0,0,0,0,0,0,0
+"It begins, as such tales often do,",,325216,0,0,0,334,0,6,369500,0,0,0,0,0,0,0
+with a pilgrim...,,325217,0,0,0,334,0,6,369501,0,0,0,0,0,0,0
+lost in the dark...,,325218,0,0,0,334,0,6,369502,0,0,0,0,0,0,0
+beset by terror.,,325219,0,0,0,366,0,6,369503,0,0,0,0,0,0,0
+Locked. Of course.,,325420,0,0,0,326,0,6,370370,0,0,0,0,0,0,0
+"I've got this--or well, this security disc does.",,325421,0,0,0,326,0,6,370371,0,0,0,0,0,0,0
+One moment!,,325422,0,0,0,358,2745,6,370372,0,0,0,0,0,0,0
+,(laughs),325423,0,0,0,326,0,6,0,370374,0,0,0,0,0,0
+,Would you look at that!,325424,0,0,0,326,0,6,0,370375,0,0,0,0,0,0
+,"Just when we thought we were stuck here forever, our heroes arrived! Ha ha ha!",325425,0,0,0,326,0,6,0,370376,0,0,0,0,0,0
+,We'll just be taking this.,325426,0,0,0,326,0,6,0,370378,0,0,0,0,0,0
+,Oughta bust us outta here real fast!,325427,0,0,0,326,0,6,0,370380,0,0,0,0,0,0
+,Thanks for all the help! Ha ha ha!,325428,0,0,0,358,5000,6,0,370381,0,0,0,0,0,0
+"Xal'atath is deep in the heart of the world as we speak,",,325429,0,0,0,326,0,6,370385,0,0,0,0,0,0,0
+and the Coreway's elevator is our only means of catching up to her.,,325430,0,0,0,326,0,6,370387,0,0,0,0,0,0,0
+Is there any way we can clear the collapsed passage faster?,,325431,0,0,0,326,0,6,370389,0,0,0,0,0,0,0
+,"All available earthen are applying their full capabilities to the effort,",325432,0,0,0,326,0,6,0,370390,0,0,0,0,0,0
+,but complications arose that require a keeper to mitigate.,325433,0,0,0,326,0,6,0,370391,0,0,0,0,0,0
+,"Tyr was summoned to assist, but has yet to arrive.",325435,0,0,0,326,0,6,0,370392,0,0,0,0,0,0
+Complications?,,325436,0,0,0,326,0,6,370395,0,0,0,0,0,0,0
+What kind of...,,325437,0,0,0,326,0,6,370396,0,0,0,0,0,0,0
+Is... is this thing on?,,325438,0,0,0,326,0,6,370399,0,0,0,0,0,0,0
+,"Dagran, is everything alright?",325439,0,0,0,326,0,6,0,370401,0,0,0,0,0,0
+No!,,325440,0,0,0,326,0,6,370402,0,0,0,0,0,0,0
+Things are VERY much NOT alright!,,325441,0,0,0,326,0,6,370403,0,0,0,0,0,0,0
+We've got a wee skardyn problem pouring out o' the Coreway passage,,325442,0,0,0,326,0,6,370404,0,0,0,0,0,0,0
+and could use some help right away!,,325443,0,0,0,326,0,6,370405,0,0,0,0,0,0,0
+GAH!,,325444,0,0,0,326,0,6,370406,0,0,0,0,0,0,0
+GOTTA GO!,,325445,0,0,0,326,0,6,370407,0,0,0,0,0,0,0
+,"Complications, young Arator.",325446,0,0,0,326,0,6,0,370408,0,0,0,0,0,0
+"Well,",,325447,0,0,0,326,0,6,370409,0,0,0,0,0,0,0
+at least this sounds like one a sword can help with.,,325448,0,0,0,326,0,6,370410,0,0,0,0,0,0,0
+,"Rhonin, what's going on?",325712,0,0,0,358,0,6,0,371033,0,0,0,0,0,0
+"The Horde, there's a bomb--we only have one chance!",,325713,0,0,0,358,0,6,371034,0,0,0,0,0,0,0
+,What? We have to get everyone out--,325714,0,0,0,358,0,6,0,371035,0,0,0,0,0,0
+There's no time!,,325715,0,0,0,358,0,6,371036,0,0,0,0,0,0,0
+"I can draw the explosion, contain it here!",,325716,0,0,0,358,0,6,371037,0,0,0,0,0,0,0
+Go!,,325717,0,0,0,358,0,6,371038,0,0,0,0,0,0,0
+,But you're the leader of the Kirin Tor!,325718,0,0,0,358,0,6,0,371039,0,0,0,0,0,0
+And you're our future!,,325719,0,0,0,358,0,6,371040,0,0,0,0,0,0,0

@@ -6,7 +6,7 @@ ID,Name_lang,LocaleMask,Create_charsetMask,Existing_charsetMask,Flags,Order
 5,Tournament,0,1,1,1,50
 6,Korea,0,10,10,0,0
 7,Tournament,0,10,10,1,50
-8,English,3277,1,1,0,0
+8,English,3533,5,5,0,0
 9,German,3277,1,1,0,0
 10,French,3277,1,1,0,0
 11,Spanish,3277,1,1,0,0

@@ -764,9 +764,9 @@ SourceText_lang,ID,ItemID,Flags,SourceTypeEnum
 |cFFFFD200發現：|r沉思者的傳送門,1175,190196,0,-1
 |cFFFFD200商人：|r威洛|n|cFFFFD200區域：|r澤瑞斯莫提斯|n|cFFFFD200陣營：|r受啟迪者 - 崇拜|n|cFFFFD200花費：|r5000|TINTERFACE\MONEYFRAME\UI-GOLDICON.BLP:0|t,1176,190237,4,2
 |cFFFFD200掉落：|r貪婪的希拉斯|n|cFFFFD200區域：|r澤瑞斯莫提斯,1177,190238,0,0
-,1178,190333,0,-1
+|cFFFFD200商人：|r歐利亞瑪努|n|cFFFFD200區域：|r澤瑞斯莫提斯|n|cFFFFD200花費：|r100|Hcurrency:1979|h|TInterface\ICONS\INV_Trinket_ProgenitorRaid_02_Blue.BLP:0|t|h,1178,190333,0,2
 |cFFFFD200寶藏：|r句法箱|n|cFFFFD200區域：|r澤瑞斯莫提斯|n,1179,190457,0,0
-,1180,190734,0,-1
+|cFFFFD200寶藏：|r砂蝕寶箱|n|cFFFFD200區域：|r澤瑞斯莫提斯,1180,190734,0,0
 ,1181,190754,0,-1
 |cFFFFD200區域：|r滋長花園,1182,190853,0,0
 |cFFFFD200區域：|r滋長花園,1183,190926,0,0
@@ -1184,7 +1184,11 @@ SourceText_lang,ID,ItemID,Flags,SourceTypeEnum
 |cFFFFD200寶物：|r|cffA335EE遠古箱子|n|cFFFFD200區域：|r金多詹的迷宮,1766,280823,4,-1
 |cFFFFD200掉落：|r克希斯|n|cFFFFD200區域：|r克希斯的解放,1767,281615,0,0
 |cFFFFD200寶物：|r|cffA335EE遠古箱子|n|cFFFFD200區域：|r金多詹的迷宮,1768,280825,4,-1
+|cFFFFD200促銷|r,1772,284220,2,9
 |cFFFFD200遊戲商城|r|n,1773,284572,2,9
 |cFFFFD200掉落：|r克希斯（傳奇）|n|cFFFFD200區域：|r克希斯的解放,1775,284159,0,-1
 |cFFFFD200任務：|r不計任何代價|n|cFFFFD200區域：|r祖阿曼|n|cFFFFD200區域：|r永歌森林|n|cFFFFD200區域：|r盤蛇島|n|cFFFFD200區域：|r阿塔烏特克寶庫,1780,281136,0,1
 |cFFFFD200任務：|r…有時就是回頭路|n|cFFFFD200區域：|r永歌森林|n|cFFFFD200區域：|r金多詹的迷宮,1781,286643,0,2
+|cFFFFD200世界事件：|r冬幕節|n|n,1782,286660,2,6
+|cFFFFD200遊戲模式：|r魔咒奇譚,1790,288899,2,-1
+|cFFFFD200遊戲模式：|r魔咒奇譚,1793,288912,2,-1
